@@ -36,6 +36,13 @@ A Python tool (standard library only) that reads a customer onboarding plan and 
 - **Repo:** https://github.com/ezequiel-contesti/saas-onboarding-automation
 - **Demo video:** https://youtu.be/oTeflhP-T4s
 
+### home-telemetry-hub
+
+A Python tool (standard library only) that pulls telemetry from smart-appliance APIs into one dashboard: Samsung SmartThings for the appliances, Open-Meteo for outdoor conditions, and a built-in simulator so it runs with no hardware. Every reading is normalized to a common format, kept in an append-only history, and checked for alerts a support engineer would look for: a fridge above food-safety temperature, a device that stopped reporting, a finished washer cycle.
+
+- Ships with 24 hours of sample readings, a dashboard screenshot, and 16 passing unit tests
+- **Repo:** https://github.com/ezequiel-contesti/home-telemetry-hub
+
 ### Portfolio & Extended CV
 
 My portfolio site and extended CV: full career history, case detail, and the complete CV behind the summary above.
