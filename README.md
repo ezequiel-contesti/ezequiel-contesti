@@ -42,6 +42,7 @@ A Python tool (standard library only) that pulls telemetry from smart-appliance 
 
 - Ships with 24 hours of sample readings, a dashboard screenshot, and 16 passing unit tests
 - **Repo:** https://github.com/ezequiel-contesti/home-telemetry-hub
+- **Demo video:** https://youtu.be/YFkezVKCZiE
 
 ### Portfolio & Extended CV
 
